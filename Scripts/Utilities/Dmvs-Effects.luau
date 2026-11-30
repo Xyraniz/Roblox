@@ -7386,40 +7386,4 @@ for name, capture in pairs(additionalEffectCaptures) do
     end
 end
 
--- Stable public catalog IDs; append new entries without renumbering existing ones.
-return {
-    ["1"] = dmvsVisualEffectBuilders.BlackholeEffect,
-    ["2"] = dmvsVisualEffectBuilders.BloodmoonEffect,
-    ["3"] = dmvsVisualEffectBuilders.BlueJelly,
-    ["4"] = dmvsVisualEffectBuilders.BlueNature,
-    ["5"] = dmvsVisualEffectBuilders.BunnyBoys,
-    ["6"] = dmvsVisualEffectBuilders.ClanFlagEffect,
-    ["7"] = dmvsVisualEffectBuilders.DragonBlossom,
-    ["8"] = dmvsVisualEffectBuilders.DusekkarEffect,
-    ["9"] = dmvsVisualEffectBuilders.DuskwingEffect,
-    ["10"] = dmvsVisualEffectBuilders.Freeze,
-    ["11"] = dmvsVisualEffectBuilders.Frostbite,
-    ["12"] = dmvsVisualEffectBuilders.Ghosted,
-    ["13"] = dmvsVisualEffectBuilders.GhostHauntEffect,
-    ["14"] = dmvsVisualEffectBuilders.GreenJelly,
-    ["15"] = dmvsVisualEffectBuilders.JackoLanternEffect,
-    ["16"] = dmvsVisualEffectBuilders.LEffect,
-    ["17"] = dmvsVisualEffectBuilders.LightningStrike,
-    ["18"] = dmvsVisualEffectBuilders.MarigoldEffect,
-    ["19"] = dmvsVisualEffectBuilders.PhoenixEffect,
-    ["20"] = dmvsVisualEffectBuilders.PrismbloomEffect,
-    ["21"] = dmvsVisualEffectBuilders.PurpleFire,
-    ["22"] = dmvsVisualEffectBuilders.PurpleJelly,
-    ["23"] = dmvsVisualEffectBuilders.RedJelly,
-    ["24"] = dmvsVisualEffectBuilders.RocketEffect,
-    ["25"] = dmvsVisualEffectBuilders.SakuraEffect,
-    ["26"] = dmvsVisualEffectBuilders.SmokeEffect,
-    ["27"] = dmvsVisualEffectBuilders.SoulveilEffect,
-    ["28"] = dmvsVisualEffectBuilders.SpiritOverload,
-    ["29"] = dmvsVisualEffectBuilders.SpookyNightEffect,
-    ["30"] = dmvsVisualEffectBuilders.SweetDemiseEffect,
-    ["31"] = dmvsVisualEffectBuilders.UFOEffect,
-    ["32"] = dmvsVisualEffectBuilders.ValkyrieEffect,
-    ["33"] = dmvsVisualEffectBuilders.VenomEffect,
-    ["34"] = dmvsVisualEffectBuilders.YellowFire,
-}
+return dmvsVisualEffectBuilders
