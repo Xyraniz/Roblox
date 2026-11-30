@@ -1,23 +1,13 @@
-
 return {
-    ["Default"] = "Beretta",
-    ["Options"] = {
-        "Beretta",
-        "Verity",
-        "Unhappy",
-        "Tócame - Santa Grifa",
-        "LIL PEEP - NUTS",
-        "Falling Down",
-        "Roar - I Can’t handle change",
-    },
-    ["Assets"] = {
-        ["Beretta"] = "94281718874647",
-        ["Verity"] = "85125256349722",
-        ["Unhappy"] = "88523902860927",
-        ["Tócame - Santa Grifa"] = "104026178677932",
-        ["LIL PEEP - NUTS"] = "98839453510161",
-        ["Falling Down"] = "75286443923155",
-        ["Roar - I Can’t handle change"] = "131063780629484",
-    },
+    Default = "1",
+    Options = {"1", "2", "3", "4", "5", "6", "7"},
+    Assets = {
+        ["1"] = "94281718874647",
+        ["2"] = "85125256349722",
+        ["3"] = "88523902860927",
+        ["4"] = "104026178677932",
+        ["5"] = "98839453510161",
+        ["6"] = "75286443923155",
+        ["7"] = "131063780629484",
+    }
 }
-
