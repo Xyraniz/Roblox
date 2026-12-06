@@ -26,30 +26,6 @@ return {
             SkyboxRt = "https://od.lk/d/NjNfOTg0NjQyNTJf/rt.png",
             SkyboxUp = "https://od.lk/d/NjNfOTg0NjQyNTBf/up.png"
         },
-        ["17"] = {
-            SkyboxBk = "https://od.lk/d/NjNfOTg0NjQyNjZf/back1.png",
-            SkyboxDn = "https://od.lk/d/NjNfOTg0NjQyNjdf/down1.png",
-            SkyboxFt = "https://od.lk/d/NjNfOTg0NjQyNjhf/front1.png",
-            SkyboxLf = "https://od.lk/d/NjNfOTg0NjQyNzBf/left.png",
-            SkyboxRt = "https://od.lk/d/NjNfOTg0NjQyNzNf/right.png",
-            SkyboxUp = "https://od.lk/d/NjNfOTg0NjQyNjlf/Up1.png"
-        },
-        ["18"] = {
-            SkyboxBk = "https://od.lk/d/NjNfOTg0NzkzMzFf/YotsubaBk.png",
-            SkyboxDn = "https://od.lk/d/NjNfOTg0NzkzMzNf/YotsubaDn.png",
-            SkyboxFt = "https://od.lk/d/NjNfOTg0NzkzMzRf/YotsubaFt.png",
-            SkyboxLf = "https://od.lk/d/NjNfOTg0NzkzMzZf/YotsubaLeft.png",
-            SkyboxRt = "https://od.lk/d/NjNfOTg0NzkzMzdf/YotsubaRt.png",
-            SkyboxUp = "https://od.lk/d/NjNfOTg0NzkzMzhf/YotsubaUp.png"
-        },
-        ["19"] = {
-            SkyboxBk = "https://od.lk/d/NjNfOTg0NzkzMTFf/bk.png",
-            SkyboxDn = "https://od.lk/d/NjNfOTg0NzkzMTJf/dn.png",
-            SkyboxFt = "https://od.lk/d/NjNfOTg0NzkzMTNf/ft.png",
-            SkyboxLf = "https://od.lk/d/NjNfOTg0NzkzMTRf/if.png",
-            SkyboxRt = "https://od.lk/d/NjNfOTg0NzkzMTZf/Rt.png",
-            SkyboxUp = "https://od.lk/d/NjNfOTg0NzkzMTVf/Up.png"
-        },
         ["20"] = {
             SkyboxBk = "https://od.lk/d/NjNfOTg0NzkzMjBf/AlyaBk.png",
             SkyboxDn = "https://od.lk/d/NjNfOTg0NzkzMjFf/alyaDn.png",
