@@ -1,4 +1,3 @@
-
 local DEFAULT_BACKGROUND_ASSET = "76639314498618"
 local SECOND_BACKGROUND_ASSET = "76941174785484"
 
@@ -23,5 +22,11 @@ return {
         {Label = "16", Value = "78521393913034", AssetId = "78521393913034"},
         {Label = "17", Value = "119680855149266", AssetId = "119680855149266"},
         {Label = "18", Value = "84310066844250", AssetId = "84310066844250"},
+        {Label = "19", Value = "120822503220094", AssetId = "120822503220094"},
+        {Label = "20", Value = "97016603362066", AssetId = "97016603362066"},
+        {Label = "21", Value = "6999203725", AssetId = "6999203725"},
+        {Label = "22", Value = "10007958490", AssetId = "10007958490"},
+        {Label = "23", Value = "1499027538", AssetId = "1499027538"},
+        {Label = "24", Value = "12934100518", AssetId = "12934100518"},
     }
 }
