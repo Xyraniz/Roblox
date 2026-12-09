@@ -17,5 +17,9 @@ return {
         {Label = "14", Value = "135676105163509", AssetId = "135676105163509"},
         {Label = "15", Value = "3040472470", AssetId = "3040472470"},
         {Label = "16", Value = "4860165748", AssetId = "4860165748"},
+        {Label = "17", Value = "12030244889", AssetId = "12030244889"},
+        {Label = "18", Value = "12749390004", AssetId = "12749390004"},
+        {Label = "19", Value = "5146843572", AssetId = "5146843572"},
+        {Label = "20", Value = "13949015366", AssetId = "13949015366"},
     }
 }
