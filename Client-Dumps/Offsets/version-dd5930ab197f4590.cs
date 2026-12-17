@@ -1,10 +1,3 @@
-/*
-  Roblox version: version-dd5930ab197f4590
-  Base: Xyraniz/Roblox Client-Dumps/Offsets (3648 entries)
-  Priority: Vexor offsets (501 entries)
-  All original non-overlapping fields are preserved.
-  Constants in this file have not been independently tested in memory.
-*/
 namespace Offsets
 {
     public static class Info
