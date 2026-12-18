@@ -1,5 +1,6 @@
 namespace Offsets
 {
+
     public static class Accessory
     {
         public const long BaseClassRva = 0x897e570;
@@ -782,6 +783,7 @@ namespace Offsets
 
     public static class BasePart
     {
+        public const long AudioCanCollide = 0x11f; // From UwU Dumper
         public const long BaseClassRva = 0x87745a0;
         public const long CastShadow = 0x120;
         public const long ClusterNode = 0x180;
@@ -791,7 +793,7 @@ namespace Offsets
         public const long Massless = 0x122;
         public const long Primitive = 0x178;
         public const long Reflectance = 0xf4;
-        public const long Shape = 0x1c0;
+        public const long Shape = 0x1c0; // UwU Dumper differs: 0x0
         public const long Transparency = 0x118;
         public const long TypeDescriptorRva = 0x87f2ea8;
         public const long VTableRva = 0x7478448;
@@ -1078,8 +1080,8 @@ namespace Offsets
     public static class ByteCode
     {
         public const long DestroyString = 0x12657d0;
-        public const long Pointer = 0x10; // servyy reported 0x18
-        public const long Size = 0x20; // servyy reported 0x28
+        public const long Pointer = 0x10; // servyy reported 0x18 | UwU Dumper differs: 0x18
+        public const long Size = 0x20; // servyy reported 0x28 | UwU Dumper differs: 0x28
     }
 
     public static class CacheableContentProvider
@@ -1091,7 +1093,7 @@ namespace Offsets
 
     public static class CachedItem
     {
-        public const long FileMeshData = 0x28;
+        public const long FileMeshData = 0x28; // UwU Dumper differs: 0x40
     }
 
     public static class Camera
@@ -1225,9 +1227,13 @@ namespace Offsets
 
     public static class ClassDescriptor
     {
+        public const long ClassBase = 0x1b8; // From UwU Dumper
+        public const long ClassName = 0x8; // From UwU Dumper
+        public const long EventDescriptors = 0x88; // From UwU Dumper
         public const long FunctionDescriptors = 0xd0;
         public const long Name = 0x8;
         public const long PropertyCount = 0x48;
+        public const long PropertyDescriptors = 0x40; // From UwU Dumper
         public const long PropertyStride = 0x10;
         public const long PropertyTable = 0x40;
     }
@@ -1321,7 +1327,7 @@ namespace Offsets
         public const long BaseClassRva = 0x897e610;
         public const long Brightness = 0xdc;
         public const long ColorLutIntensity = 0xe0;
-        public const long Contrast = 0xe4;
+        public const long Contrast = 0xe4; // UwU Dumper differs: 0x7f
         public const long Creator = 0x92f9540;
         public const long Enabled = 0x98;
         public const long Saturation = 0xe8;
@@ -1559,6 +1565,7 @@ namespace Offsets
         public const long PlaceId = 0x1a8;
         public const long PlaceVersion = 0x1c4;
         public const long PrimitiveCount = 0x460; // servyy reported 0x410
+        public const long ScriptContext = 0x450; // From UwU Dumper
         public const long ServerIP = 0x5d0;
         public const long ToRenderView1 = 0x1e0;
         public const long ToRenderView2 = 0x8;
@@ -1844,7 +1851,7 @@ namespace Offsets
 
     public static class FastCluster
     {
-        public const long BindingSubobject = 0x138; // servyy reported 0x90
+        public const long BindingSubobject = 0x138; // servyy reported 0x90 | UwU Dumper differs: 0x90
         public const long EntityBegin = 0x48;
         public const long EntityBeginVote = 0x48;
         public const long EntityEnd = 0x50;
@@ -1864,8 +1871,8 @@ namespace Offsets
 
     public static class FastClusterBinding
     {
-        public const long Cluster = 0x60;
-        public const long Owner = 0x10; // servyy reported 0x60
+        public const long Cluster = 0x60; // UwU Dumper differs: 0x18
+        public const long Owner = 0x10; // servyy reported 0x60 | UwU Dumper differs: 0x60
         public const long VTableRva = 0x76183d0;
     }
 
@@ -1883,11 +1890,12 @@ namespace Offsets
         public const long EntityVTableVote = 0x76184b0;
         public const long MaterialControlBlock = 0x28;
         public const long MaterialPtr = 0x20;
-        public const long MeshVTableRva = 0x75b3020; // servyy reported 0x76184f8
+        public const long MeshVTableRva = 0x75b3020; // servyy reported 0x76184f8 | UwU Dumper differs: 0x76184f8
+        public const long NextEntity = 0x28; // From UwU Dumper
         public const long PrimitiveIndexArrayPtr = 0x80;
         public const long PrimitivePtr = 0x8;
         public const long RenderQueueId = 0x10;
-        public const long Stride = 0x280;
+        public const long Stride = 0x280; // UwU Dumper differs: 0x28
         public const long TechniqueArrayPtr = 0x70;
         public const long VertexBuffer = 0x50;
         public const long VTableRva = 0x76184b0;
@@ -1950,11 +1958,11 @@ namespace Offsets
     {
         public const long BaseClassRva = 0x87742f8;
         public const long Creator = 0x9323af0;
-        public const long Enabled = 0xc8;
-        public const long Heat = 0xc0;
+        public const long Enabled = 0xc8; // UwU Dumper differs: 0x30
+        public const long Heat = 0xc0; // UwU Dumper differs: 0x28
         public const long LocalTransparencyModifier = 0xb8;
         public const long Size = 0xc4;
-        public const long TimeScale = 0xbc;
+        public const long TimeScale = 0xbc; // UwU Dumper differs: 0x24
         public const long TypeDescriptorRva = 0x89a0ec0;
         public const long VTableRva = 0x763c7b8;
     }
@@ -2038,7 +2046,7 @@ namespace Offsets
 
     public static class FunctionDescriptor
     {
-        public const long Function = 0xb0;
+        public const long Function = 0xb0; // UwU Dumper differs: 0x80
     }
 
     public static class Functions
@@ -2060,6 +2068,9 @@ namespace Offsets
         public const long FileMesh_SetMeshId = 0xbd4cf0;
         public const long FileMesh_SetTextureContent = 0xbd52d0;
         public const long FileMesh_SetTextureId = 0xbd51c0;
+        public const long FindPartOnRay = unchecked((long)0xffff8203c56c2950UL); // From UwU Dumper; source recommends resolving via function descriptors at runtime
+        public const long FindPartOnRayWithIgnoreList = unchecked((long)0xffff8203c56c2b10UL); // From UwU Dumper; source recommends resolving via function descriptors at runtime
+        public const long FindPartOnRayWithWhitelist = unchecked((long)0xffff8203c5692970UL); // From UwU Dumper; source recommends resolving via function descriptors at runtime
         public const long Fire_SetColor = 0xe44f90;
         public const long Fire_SetEnabled = 0xe45830;
         public const long Fire_SetHeat = 0xe450d0;
@@ -2092,10 +2103,12 @@ namespace Offsets
         public const long Pants_SetPantsTemplate = 0x10048d0;
         public const long Print = 0x2511980;
         public const long PrintIdentity = 0x21a3f40;
+        public const long Raycast = unchecked((long)0xffff8203c56921f0UL); // From UwU Dumper; source recommends resolving via function descriptors at runtime
         public const long Script_SetSource = 0xfdd550;
         public const long ScriptContextResume = 0x20ea070;
-        public const long Shapecast = 0xa81e90;
+        public const long Shapecast = 0xa81e90; // UwU Dumper differs: 0xffff8203c5741b20
         public const long Shirt_SetShirtTemplate = 0xfd9e00;
+        public const long StepPhysics = unchecked((long)0xffff8203c5715aa0UL); // From UwU Dumper; source recommends resolving via function descriptors at runtime
         public const long WeldConstraint_SetPart0 = 0x9ea6e0;
         public const long WeldConstraint_SetPart1 = 0x9eaca0;
     }
@@ -2153,6 +2166,13 @@ namespace Offsets
         public const long GetImplPtrRva2 = 0x8b07448;
     }
 
+    public static class GetTextBoundsParams
+    {
+        public const long Font = 0x28; // From UwU Dumper
+        public const long Text = 0x8; // From UwU Dumper
+        public const long Width = 0x34; // From UwU Dumper
+    }
+
     public static class global_State
     {
         public const long mainthread = 0xf0; // servyy reported 0x1e8
@@ -2201,12 +2221,18 @@ namespace Offsets
     {
         public const long AbsolutePosition = 0xf4;
         public const long AbsoluteRotation = 0xd0;
-        public const long AbsoluteSize = 0xfc;
+        public const long AbsoluteSize = 0xfc; // UwU Dumper differs: 0x0
     }
 
     public static class GuiBase2d
     {
+        public const long AbsolutePosition = 0x3c; // From UwU Dumper
+        public const long AbsoluteRotation = 0x18; // From UwU Dumper
+        public const long AbsoluteSize = 0x44; // From UwU Dumper
+        public const long AutoLocalize = 0x64; // From UwU Dumper
         public const long BaseClassRva = 0x87c5c58;
+        public const long Localize = 0x4c; // From UwU Dumper
+        public const long SelectionGroup = 0x66; // From UwU Dumper
         public const long TypeDescriptorRva = 0x88e5558;
         public const long VTableRva = 0x7588518;
     }
@@ -2241,35 +2267,37 @@ namespace Offsets
 
     public static class GuiObject
     {
-        public const long Active = 0x340;
-        public const long AnchorPoint = 0x2f0;
+        public const long Active = 0x340; // UwU Dumper differs: 0xf0
+        public const long AnchorPoint = 0x2f0; // UwU Dumper differs: 0xa0
         public const long AutomaticSize = 0x2f8;
-        public const long BackgroundColor3 = 0x2d8;
-        public const long BackgroundTransparency = 0x2fc;
+        public const long BackgroundColor3 = 0x2d8; // UwU Dumper differs: 0x88
+        public const long BackgroundTransparency = 0x2fc; // UwU Dumper differs: 0x2e4, 0xac
         public const long BaseClassRva = 0x88e5558;
-        public const long BorderColor3 = 0x2e4;
+        public const long BorderColor = 0x94; // From UwU Dumper
+        public const long BorderColor3 = 0x2e4; // UwU Dumper differs: 0x94
         public const long BorderMode = 0x300;
-        public const long BorderSizePixel = 0x304;
-        public const long ClipsDescendants = 0x341;
+        public const long BorderSizePixel = 0x304; // UwU Dumper differs: 0xb4
+        public const long ClipsDescendants = 0x341; // UwU Dumper differs: 0xf1
+        public const long Draggable = 0xf2; // From UwU Dumper
         public const long GuiState = 0x310;
         public const long Image = 0x670;
         public const long ImageRectOffset = 0x7c4;
-        public const long Interactable = 0x343;
-        public const long LayoutOrder = 0x314;
-        public const long Position = 0x2a8;
+        public const long Interactable = 0x343; // UwU Dumper differs: 0xf3
+        public const long LayoutOrder = 0x314; // UwU Dumper differs: 0xc4
+        public const long Position = 0x2a8; // UwU Dumper differs: 0x58
         public const long RichText = 0x7d0; // servyy reported 0xb25
-        public const long Rotation = 0xd0;
-        public const long ScreenGui_Enabled = 0x404; // servyy reported 0x260
-        public const long Selectable = 0x344;
+        public const long Rotation = 0xd0; // UwU Dumper differs: 0xdc
+        public const long ScreenGui_Enabled = 0x404; // servyy reported 0x260 | UwU Dumper differs: 0x40d
+        public const long Selectable = 0x344; // UwU Dumper differs: 0xf4
         public const long SelectionOrder = 0x330;
-        public const long Size = 0x2c8;
+        public const long Size = 0x2c8; // UwU Dumper differs: 0x78
         public const long SizeConstraint = 0x338;
         public const long Text = 0xa38; // servyy reported 0xab8
         public const long TextColor3 = 0xae8;
         public const long TypeDescriptorRva = 0x89568a0;
-        public const long Visible = 0x81c; // servyy reported 0x345
+        public const long Visible = 0x81c; // servyy reported 0x345 | UwU Dumper differs: 0x715, 0xf5
         public const long VTableRva = 0x758d700;
-        public const long ZIndex = 0x33c;
+        public const long ZIndex = 0x33c; // UwU Dumper differs: 0xec
     }
 
     public static class GuiService
@@ -2294,8 +2322,12 @@ namespace Offsets
     {
         public const long BaseClassRva = 0x897f158;
         public const long CFrame = 0x100;
+        public const long Lenght = 0x190; // From UwU Dumper
+        public const long LenghtVector = 0x130; // From UwU Dumper
+        public const long THickness = 0x194; // From UwU Dumper
         public const long TypeDescriptorRva = 0x897f128;
         public const long VTableRva = 0x75cea88;
+        public const long ZIndex = 0x140; // From UwU Dumper
     }
 
     public static class Handles
@@ -2448,7 +2480,7 @@ namespace Offsets
         public const long DisplayName = 0xa0;
         public const long EvaluateStateMachine = 0x1d1;
         public const long FinishedState = 0x1d2;
-        public const long FloorMaterial = 0x178;
+        public const long FloorMaterial = 0x178; // UwU Dumper differs: 0x0
         public const long Health = 0x184;
         public const long HealthDisplayDistance = 0x17c;
         public const long HealthDisplayType = 0x180;
@@ -2946,7 +2978,7 @@ namespace Offsets
     public static class LocalScript
     {
         public const long BaseClassRva = 0x8930fe0;
-        public const long ByteCode = 0x178;
+        public const long ByteCode = 0x178; // UwU Dumper differs: 0x0
         public const long Creator = 0x9357940;
         public const long GUID = 0xb8;
         public const long Hash = 0x188;
@@ -2985,7 +3017,7 @@ namespace Offsets
     public static class LRUNode
     {
         public const long AssetID = 0x10;
-        public const long CachedItem = 0x38;
+        public const long CachedItem = 0x38; // UwU Dumper differs: 0x40
         public const long Next = 0x0;
     }
 
@@ -3321,11 +3353,11 @@ namespace Offsets
     public static class ModuleScript
     {
         public const long BaseClassRva = 0x8930878;
-        public const long ByteCode = 0x680; // servyy reported 0x120
+        public const long ByteCode = 0x680; // servyy reported 0x120 | UwU Dumper differs: 0x0
         public const long Creator = 0x9356d60;
         public const long GUID = 0xb8;
-        public const long Hash = 0x348;
-        public const long IsCoreScript = 0x95;
+        public const long Hash = 0x348; // UwU Dumper differs: 0x0
+        public const long IsCoreScript = 0x95; // UwU Dumper differs: 0x0
         public const long LinkedSource = 0x100;
         public const long Source = 0x118;
         public const long TypeDescriptorRva = 0x8933af8;
@@ -3363,7 +3395,7 @@ namespace Offsets
         public const long InputObject = 0xe8;
         public const long InputObject2 = 0xf8;
         public const long MousePosition = 0xbc;
-        public const long Sensitivity = 0x214;
+        public const long Sensitivity = 0x214; // UwU Dumper differs: 0x0
         public const long SensitivityPointer = 0x0;
         public const long TypeDescriptorRva = 0x899d708;
         public const long VTableRva = 0x7624310;
@@ -3697,7 +3729,7 @@ namespace Offsets
         public const long LocaleId = 0x790;
         public const long LocalPlayer = 0x118;
         public const long MaximumSimulationRadius = 0x3d8;
-        public const long MaxZoomDistance = 0x3a0; // servyy reported 0x36
+        public const long MaxZoomDistance = 0x3a0; // servyy reported 0x36 | UwU Dumper differs: 0xfd
         public const long MinZoomDistance = 0x3a4;
         public const long ModelInstance = 0x2d0;
         public const long Mouse = 0x1390;
@@ -3757,6 +3789,7 @@ namespace Offsets
     {
         public const long BaseClassRva = 0x87a46f8;
         public const long LocalPlayer = 0x118;
+        public const long MaxPlayers = 0x88; // From UwU Dumper
         public const long TypeDescriptorRva = 0x89a27c8;
         public const long VTableRva = 0x76406c0;
     }
@@ -3828,8 +3861,8 @@ namespace Offsets
 
     public static class PrimitiveFlags
     {
-        public const long Anchored = 0x1; // servyy reported 0x2
-        public const long CanCollide = 0x2; // servyy reported 0x8
+        public const long Anchored = 0x1; // servyy reported 0x2 | UwU Dumper differs: 0x2
+        public const long CanCollide = 0x2; // servyy reported 0x8 | UwU Dumper differs: 0x8
         public const long CanQuery = 0x20;
         public const long CanTouch = 0x10;
     }
@@ -3854,10 +3887,12 @@ namespace Offsets
     public static class PropertyDescriptor
     {
         public const long Accessor = 0xb8;
+        public const long GetSetImpl = 0xb8; // From UwU Dumper
         public const long Getter = 0x8;
         public const long Name = 0x8;
         public const long Owner = 0x30;
         public const long Setter = 0x10;
+        public const long TType = 0x70; // From UwU Dumper
     }
 
     public static class Proto
@@ -3982,9 +4017,109 @@ namespace Offsets
 
     public static class ReflectionType
     {
+        public const long AdReward = 0x5f; // From UwU Dumper
+        public const long AnimationContext = 0x54; // From UwU Dumper
+        public const long AnimationMask = 0x4d; // From UwU Dumper
+        public const long AnimationMaskModifier = 0x5a; // From UwU Dumper
+        public const long AnimationPose = 0x4e; // From UwU Dumper
+        public const long AnimTrackMetadata = 0x65; // From UwU Dumper
+        public const long AnimTrackPlayState = 0x64; // From UwU Dumper
+        public const long AnimTrackWeight = 0x66; // From UwU Dumper
+        public const long Array = 0x24; // From UwU Dumper
+        public const long ArticulatedJoint = 0x53; // From UwU Dumper
+        public const long AssetContentMap = 0x60; // From UwU Dumper
+        public const long Axes = 0x16; // From UwU Dumper
+        public const long BinaryString = 0x1e; // From UwU Dumper
+        public const long Bool = 0x1; // From UwU Dumper
+        public const long BrickColor = 0x1c; // From UwU Dumper
+        public const long Buffer = 0x56; // From UwU Dumper
+        public const long CatalogSearchParams = 0x46; // From UwU Dumper
+        public const long CellId = 0x19; // From UwU Dumper
+        public const long ClipEvaluator = 0x4f; // From UwU Dumper
+        public const long CollectionHandle = 0x20; // From UwU Dumper
+        public const long Color3 = 0x11; // From UwU Dumper
+        public const long Color3uint8 = 0x12; // From UwU Dumper
+        public const long ColorSequence = 0x2a; // From UwU Dumper
+        public const long ColorSequenceKeypoint = 0x2b; // From UwU Dumper
+        public const long Connection = 0x30; // From UwU Dumper
+        public const long Content = 0x5b; // From UwU Dumper
+        public const long ContentId = 0x31; // From UwU Dumper
+        public const long CoordinateFrame = 0x10; // From UwU Dumper
+        public const long CSGPropertyData = 0x48; // From UwU Dumper
+        public const long DateTime = 0x40; // From UwU Dumper
+        public const long DebugTable = 0x45; // From UwU Dumper
+        public const long DescribedBase = 0x32; // From UwU Dumper
+        public const long Dictionary = 0x25; // From UwU Dumper
+        public const long DockWidgetPluginGuiInfo = 0x38; // From UwU Dumper
+        public const long Double = 0x5; // From UwU Dumper
+        public const long Enum = 0x21; // From UwU Dumper
+        public const long EventInstance = 0x36; // From UwU Dumper
+        public const long Faces = 0x15; // From UwU Dumper
+        public const long FacsReplicationData = 0x59; // From UwU Dumper
+        public const long Float = 0x4; // From UwU Dumper
+        public const long FloatCurveKey = 0x3c; // From UwU Dumper
+        public const long Font = 0x4a; // From UwU Dumper
+        public const long Function = 0x29; // From UwU Dumper
+        public const long GenericFunction = 0x28; // From UwU Dumper
+        public const long GuidData = 0x1a; // From UwU Dumper
+        public const long Instance = 0x8; // From UwU Dumper
+        public const long InstanceRef = 0x51; // From UwU Dumper
+        public const long Instances = 0x9; // From UwU Dumper
+        public const long Int = 0x2; // From UwU Dumper
+        public const long Int64 = 0x3; // From UwU Dumper
+        public const long LazyTable = 0x44; // From UwU Dumper
+        public const long Map = 0x26; // From UwU Dumper
         public const long Name = 0x8;
+        public const long NetAssetHandle = 0x5c; // From UwU Dumper
+        public const long NetAssetRef = 0x5d; // From UwU Dumper
+        public const long NumberRange = 0x2c; // From UwU Dumper
+        public const long NumberSequence = 0x2d; // From UwU Dumper
+        public const long NumberSequenceKeypoint = 0x2e; // From UwU Dumper
+        public const long Object = 0x5e; // From UwU Dumper
+        public const long OpenCloudModel = 0x50; // From UwU Dumper
+        public const long OptionalCoordinateFrame = 0x47; // From UwU Dumper
+        public const long OverlapParams = 0x43; // From UwU Dumper
+        public const long Path2DControlPoint = 0x57; // From UwU Dumper
+        public const long PathWaypoint = 0x3b; // From UwU Dumper
+        public const long PhysicalProperties = 0x1b; // From UwU Dumper
+        public const long PluginDrag = 0x39; // From UwU Dumper
+        public const long Property = 0x22; // From UwU Dumper
+        public const long ProtectedString = 0x7; // From UwU Dumper
+        public const long Random = 0x3a; // From UwU Dumper
+        public const long Ray = 0xa; // From UwU Dumper
+        public const long RaycastParams = 0x41; // From UwU Dumper
+        public const long RaycastResult = 0x42; // From UwU Dumper
+        public const long Rect2D = 0xf; // From UwU Dumper
+        public const long RefType = 0x33; // From UwU Dumper
+        public const long Region3 = 0x17; // From UwU Dumper
+        public const long Region3int16 = 0x18; // From UwU Dumper
+        public const long ReplicationPV = 0x58; // From UwU Dumper
+        public const long RotationCurveKey = 0x3d; // From UwU Dumper
+        public const long ScopedInstanceIdentity = 0x67; // From UwU Dumper
+        public const long Secret = 0x55; // From UwU Dumper
+        public const long SecurityCapabilities = 0x52; // From UwU Dumper
+        public const long SharedString = 0x3f; // From UwU Dumper
+        public const long SharedTable = 0x4b; // From UwU Dumper
+        public const long SharedTableIterator = 0x4c; // From UwU Dumper
+        public const long SlimReplicationData = 0x61; // From UwU Dumper
+        public const long String = 0x6; // From UwU Dumper
+        public const long Surface = 0x1f; // From UwU Dumper
+        public const long SystemAddress = 0x1d; // From UwU Dumper
         public const long Tag = 0x28;
+        public const long Tuple = 0x23; // From UwU Dumper
+        public const long TweenInfo = 0x37; // From UwU Dumper
         public const long TypeId = 0x30;
+        public const long UDim = 0x13; // From UwU Dumper
+        public const long UDim2 = 0x14; // From UwU Dumper
+        public const long UniqueId = 0x49; // From UwU Dumper
+        public const long User = 0x62; // From UwU Dumper
+        public const long ValueCurveKey = 0x3e; // From UwU Dumper
+        public const long Variant = 0x27; // From UwU Dumper
+        public const long Vector2 = 0xb; // From UwU Dumper
+        public const long Vector2int16 = 0xd; // From UwU Dumper
+        public const long Vector3 = 0xc; // From UwU Dumper
+        public const long Vector3int16 = 0xe; // From UwU Dumper
+        public const long WebViewParams = 0x63; // From UwU Dumper
     }
 
     public static class RegionNode
@@ -4050,7 +4185,7 @@ namespace Offsets
 
     public static class RenderView
     {
-        public const long DeviceD3D11 = 0x10;
+        public const long DeviceD3D11 = 0x10; // UwU Dumper differs: 0x0
         public const long LightingValid = 0x0;
         public const long RenderValid = 0x0;
         public const long SkyboxValid = 0x28d;
@@ -4119,14 +4254,17 @@ namespace Offsets
     {
         public const long Active = 0x2b8;
         public const long BaseClassRva = 0x877b038;
-        public const long CartoonFactor = 0x298;
+        public const long CartoonFactor = 0x298; // UwU Dumper differs: 0x30
         public const long Creator = 0x92ed790;
-        public const long MaxSpeed = 0x29c;
-        public const long MaxThrust = 0x2a0;
-        public const long TargetRadius = 0x2a4;
-        public const long ThrustD = 0x2a8;
-        public const long ThrustP = 0x2ac;
-        public const long TurnD = 0x2b0;
+        public const long MaxSpeed = 0x29c; // UwU Dumper differs: 0x34
+        public const long MaxThrust = 0x2a0; // UwU Dumper differs: 0x38
+        public const long MaxTorque = 0x18; // From UwU Dumper
+        public const long TargetOffset = 0x24; // From UwU Dumper
+        public const long TargetRadius = 0x2a4; // UwU Dumper differs: 0x3c
+        public const long ThrustD = 0x2a8; // UwU Dumper differs: 0x40
+        public const long ThrustP = 0x2ac; // UwU Dumper differs: 0x44
+        public const long TurnD = 0x2b0; // UwU Dumper differs: 0x48
+        public const long TurnP = 0x4c; // From UwU Dumper
         public const long TypeDescriptorRva = 0x899ff40;
         public const long VTableRva = 0x7632a98;
     }
@@ -4179,8 +4317,8 @@ namespace Offsets
     public static class RunService
     {
         public const long BaseClassRva = 0x87a46f8;
-        public const long HeartbeatFPS = 0xc8;
-        public const long HeartbeatTask = 0xd8;
+        public const long HeartbeatFPS = 0xc8; // UwU Dumper differs: 0xc0
+        public const long HeartbeatTask = 0xd8; // UwU Dumper differs: 0x87c8
         public const long TypeDescriptorRva = 0x898f840;
         public const long VTableRva = 0x760a110;
     }
@@ -4233,7 +4371,7 @@ namespace Offsets
     public static class Script
     {
         public const long BaseClassRva = 0x8930950;
-        public const long ByteCode = 0x178;
+        public const long ByteCode = 0x178; // UwU Dumper differs: 0x0
         public const long Creator = 0x9352100;
         public const long GUID = 0xb8;
         public const long Hash = 0x188;
@@ -4598,7 +4736,7 @@ namespace Offsets
         public const long BaseClassRva = 0x899be00;
         public const long Creator = 0x92f9e80;
         public const long MeshId = 0xe0;
-        public const long Offset = 0x9c; // servyy reported 0xa0
+        public const long Offset = 0x9c; // servyy reported 0xa0 | UwU Dumper differs: 0xa0
         public const long Scale = 0xac;
         public const long TypeDescriptorRva = 0x899bd80;
         public const long VTableRva = 0x761f380;
@@ -5200,7 +5338,7 @@ namespace Offsets
         public const long CanBeDropped = 0x4b0;
         public const long Creator = 0x930a550;
         public const long Deactivate = 0x3a57900;
-        public const long Enabled = 0x4b1;
+        public const long Enabled = 0x4b1; // UwU Dumper differs: 0x195
         public const long Grip = 0x4a4; // servyy reported 0x480
         public const long GripPos = 0x4a4;
         public const long ManualActivationOnly = 0x4b2;
@@ -5335,6 +5473,11 @@ namespace Offsets
         public const long BaseClassRva = 0x87a46f8;
         public const long TypeDescriptorRva = 0x89c35e0;
         public const long VTableRva = 0x7682c48;
+    }
+
+    public static class Types
+    {
+        public const long AllTypes = 0x9380168; // From UwU Dumper
     }
 
     public static class UIAspectRatioConstraint
@@ -5843,6 +5986,7 @@ namespace Offsets
     {
         public const long FallenPartsDestroyHeight = 0x28c;
         public const long Gravity = 0x298;
+        public const long Primitives = 0x0; // From UwU Dumper; zero/unavailable, verify before use
         public const long worldStepsPerSec = 0x8f8;
     }
 
@@ -5856,14 +6000,19 @@ namespace Offsets
 
     public static class WorldRoot
     {
+        public const long AutoSimulate = 0x54; // From UwU Dumper
         public const long BaseClassRva = 0x87f2570;
+        public const long GravityDirection = 0x30; // From UwU Dumper
         public const long RaycastBoundDesc = 0x8ad1530;
         public const long RaycastBoundFn = 0xb0;
         public const long RaycastBoundFnRva = 0xa80670;
         public const long RaycastDescriptorRva = 0x8ad1530;
+        public const long SimulationRate = 0x4c; // From UwU Dumper
         public const long TypeDescriptorRva = 0x87f24d8;
         public const long VbPtr = 0xa0;
         public const long VTableRva = 0x7451a30;
+        public const long Wind = 0x50; // From UwU Dumper
+        public const long WindDirection = 0x3c; // From UwU Dumper
     }
 
     public static class WrapContentProvider
